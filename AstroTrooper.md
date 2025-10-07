@@ -2,13 +2,12 @@
 Small and accurate, very useful in closed area
 ![AstroTrooper in-game](https://github.com/AstricUnion/AstroBots/blob/main/assets/astrotrooper.jpg?raw=true)
 
-> [!INFO]
+> [!TIP]
 > To use it, you need to just copy this code:
-
-> ```lua
+>```lua
 > --@include https://github.com/AstricUnion/AstroBots/raw/refs/heads/main/projects/astrotrooper.lua as astro
 > require("astro")
-> ```
+>```
 
 > [!WARNING]
 > To use full power of this chip, you need this rights: `entity.applyDamage`, `entity.setVelocity`, `game.blastDamage`
