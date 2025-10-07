@@ -21,11 +21,21 @@ Small and accurate, very useful in closed area
 ## 🪄 Abilities
 ### Blasters
 Has an 8 ammo (4 per blaster). Takes 50 damage. Blaster reload takes 0.5 seconds
+<details>
+<summary>Demo</summary>
+
 ![Blasters in game](https://github.com/AstricUnion/AstroBots/blob/main/assets/astrotrooper_blasters.gif?raw=true)
+
+</details>
 
 ### Dash
 Has cooldown 3 seconds. Takes 50 damage per tick to entity in front of AstroTrooper
+<details>
+<summary>Demo</summary>
+
 ![Dash in game](https://github.com/AstricUnion/AstroBots/blob/main/assets/astrotrooper_dash.gif?raw=true)
+
+</details>
 
 
 ***
