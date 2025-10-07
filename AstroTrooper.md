@@ -4,6 +4,7 @@ Small and accurate, very useful in closed area
 
 > [!INFO]
 > To use it, you need to just copy this code:
+
 > ```lua
 > --@include https://github.com/AstricUnion/AstroBots/raw/refs/heads/main/projects/astrotrooper.lua as astro
 > require("astro")
@@ -27,4 +28,4 @@ Has cooldown 3 seconds. Takes 50 damage per tick to entity in front of AstroTroo
 
 
 ***
-`Designed by Ratyuha`
+`AstroTrooper, designed by Ratyuha`
