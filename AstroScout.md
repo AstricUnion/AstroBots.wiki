@@ -13,14 +13,15 @@ Very powerful, has an arms and a Berserk mode
 > To use full power of this chip, you need this rights: `entity.applyDamage`, `entity.setVelocity`, `game.blastDamage`
 
 ## ⌨️ Controls
-* *WASD* - movement
-* *Shift and space* - Move down and up
-* *R* - laser
-* *LMB* - punch
-* *RMB* - punch with claws
-* *F* - Berserk mode
-* *Wheel* - Block
-* *G* - Dash
+* **WASD** - Movement
+* **Shift and space** - Move down and up
+* **CTRL** - Sprint
+* **R** - Laser
+* **LMB** - Punch
+* **RMB** - Claw-strike
+* **F** - Berserk mode
+* **Wheel** - Block
+* **G** - Dash
 
 ## 🪄 Abilities
 ### Laser

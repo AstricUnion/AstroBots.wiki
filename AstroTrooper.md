@@ -13,10 +13,11 @@ Small and accurate, very useful in closed area
 > To use full power of this chip, you need this rights: `entity.applyDamage`, `entity.setVelocity`, `game.blastDamage`
 
 ## ⌨️ Controls
-* *WASD* - Movement
-* *Shift and space* - Move down or up
-* *LMB* - Shoot with blasters
-* *RMB* - Dash
+* **WASD** - Movement
+* **Shift and space** - Move down or up
+* **CTRL** - Sprint
+* **LMB** - Shoot with blasters
+* **RMB** - Dash
 
 ## 🪄 Abilities
 ### Blasters
