@@ -35,8 +35,8 @@ Has a 6 seconds charge. Can be activated in any time
 ### Punch
 Weak punch, takes 350 damage
 
-### Claws
-Claws, that takes 600 damage and heals 15% from taked damage
+### Claw-strike
+Claw-strike takes 600 damage and heals 15% from taked damage
 
 ### Berserk
 
@@ -49,7 +49,7 @@ Berserk mode gives multipliers to
 * Attack radius (120%)
 
 ### Dash
-Has cooldown 3 seconds after stop. Punches with claws for 1200 damage to entity in front of AstroScout
+Has cooldown 3 seconds after stop. Beats with its claws for 1200 damage to entity in front of AstroScout
 
 ### Block
 Absorbs 60% of damage to AstroScout, but fills Berserk bar by 120% of this damage

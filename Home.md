@@ -5,7 +5,7 @@ There you can find information about soldiers, how to create your own AstroBot a
 
 
 ## ✅ Active soldiers
-* [[🪖 AstroTrooper]]
+* [[AstroTrooper]]
 * [[AstroScout]]
 
 ## ⏳ In progress, archived or cancelled soldiers
