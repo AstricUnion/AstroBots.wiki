@@ -3,7 +3,7 @@ Small and accurate, very useful in closed area
 ![AstroTrooper in-game](https://github.com/AstricUnion/AstroBots/blob/main/assets/astrotrooper.jpg?raw=true)
 
 > [!TIP]
-> To use it, you need to just copy this code:
+> To use it, you just need to copy this code in your chip:
 >```lua
 > --@include https://github.com/AstricUnion/AstroBots/raw/refs/heads/main/projects/astrotrooper.lua as astro
 > require("astro")
