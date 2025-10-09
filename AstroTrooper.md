@@ -12,6 +12,9 @@ Small and accurate, very useful in closed area
 > [!WARNING]
 > To use full power of this chip, you need this rights: `entity.applyDamage`, `entity.setVelocity`, `game.blastDamage`
 
+> [!IMPORTANT]
+> Chip requires `sf_props_burstmax 5`
+
 ## ⌨️ Controls
 * **WASD** - Movement
 * **Shift and space** - Move down or up

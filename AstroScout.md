@@ -12,6 +12,9 @@ Very powerful, has an arms and a Berserk mode
 > [!WARNING]
 > To use full power of this chip, you need this rights: `entity.applyDamage`, `entity.setVelocity`, `game.blastDamage`
 
+> [!IMPORTANT]
+> Chip requires `sf_props_burstmax 9`
+
 ## ⌨️ Controls
 * **WASD** - Movement
 * **Shift and space** - Move down and up
